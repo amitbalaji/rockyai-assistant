@@ -1,0 +1,6 @@
+{
+  "name": "Sotto — Real-Time Mac Meeting Copilot",
+  "description": "Real-time meeting transcription and automatic AI answer suggestions for Microsoft Teams and Google Meet on macOS.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
